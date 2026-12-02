@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "version": "v1.5.2",
+      "previous": "v1.5.1",
+      "date": "2026-12-02",
+      "templateCount": 899,
+      "added": [
+        "Open Notebook",
+        "SillyTavern"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Kumbara",
+          "fields": [
+            "env"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.1",
       "previous": "v1.5.0",
       "date": "2026-12-01",
