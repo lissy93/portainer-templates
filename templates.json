@@ -261,7 +261,7 @@
         "Wiki"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/apps/electron/resources/icons/icon_stable_512x512.png",
+      "logo": "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/core/public/favicon-192.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -699,7 +699,7 @@
         "Productivity"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/frontend/src/media/logo/anything-llm-icon.png",
+      "logo": "https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/frontend/public/favicon.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -2859,7 +2859,7 @@
         {
           "name": "BYTEBASE_DB_PASSWORD",
           "label": "Database password (required)",
-          "description": "For Bytebase's own Postgres. Generate one with: openssl rand -hex 32. Keep it the same when you redeploy."
+          "description": "For Bytebase's own Postgres. Letters and numbers only, since it goes into a database URL. Generate one with: openssl rand -hex 32. Keep it the same when you redeploy."
         },
         {
           "name": "BYTEBASE_PORT",
@@ -3277,7 +3277,7 @@
         {
           "name": "CASDOOR_DB_PASSWORD",
           "label": "Database password (required)",
-          "description": "Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Casdoor can't reach its database."
+          "description": "Letters and numbers only, since it goes into a database connection string. Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Casdoor can't reach its database."
         },
         {
           "name": "CASDOOR_PORT",
@@ -5524,7 +5524,7 @@
         "Tools"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/dbgate/dbgate/master/packages/web/public/logo512.png",
+      "logo": "https://raw.githubusercontent.com/dbgate/dbgate/master/app/icons/128x128.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -6721,7 +6721,7 @@
         "Home Automation"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/donetick/donetick/develop/assets/logo.svg",
+      "logo": "https://raw.githubusercontent.com/donetick/donetick/develop/assets/icon.png",
       "image": "donetick/donetick:latest",
       "restart_policy": "unless-stopped",
       "ports": [
@@ -7819,7 +7819,7 @@
         "Finance"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/mayswind/ezbookkeeping/main/public/img/ezbookkeeping-512.png",
+      "logo": "https://raw.githubusercontent.com/mayswind/ezbookkeeping/main/public/touchicon.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -8799,7 +8799,7 @@
         {
           "name": "FLAGSMITH_DB_PASSWORD",
           "label": "Database password (required)",
-          "description": "Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Flagsmith can't reach its database."
+          "description": "Letters and numbers only, since it goes into a database URL. Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Flagsmith can't reach its database."
         },
         {
           "name": "FLAGSMITH_SECURE_COOKIES",
@@ -10834,7 +10834,7 @@
         "Productivity"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/gristlabs/grist-core/main/static/icons/grist.png",
+      "logo": "https://raw.githubusercontent.com/gristlabs/grist-core/main/static/icons/favicon.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -14494,7 +14494,7 @@
         "Finance"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/TomBursch/kitchenowl/main/kitchenowl/assets/icon/icon-rounded.png",
+      "logo": "https://raw.githubusercontent.com/TomBursch/kitchenowl/main/kitchenowl/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -16916,7 +16916,7 @@
         "Media"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/Maintainerr/Maintainerr/development/apps/ui/public/logo_icon.svg",
+      "logo": "https://raw.githubusercontent.com/Maintainerr/Maintainerr/development/apps/ui/public/logo.png",
       "image": "ghcr.io/maintainerr/maintainerr:3",
       "restart_policy": "unless-stopped",
       "ports": [
@@ -21249,7 +21249,7 @@
         "Media"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/iib0011/omni-tools/main/public/web-app-manifest-512x512.png",
+      "logo": "https://raw.githubusercontent.com/iib0011/omni-tools/main/public/apple-touch-icon.png",
       "image": "iib0011/omni-tools:latest",
       "restart_policy": "unless-stopped",
       "ports": [
@@ -27069,7 +27069,7 @@
         {
           "name": "RYOT_DB_PASSWORD",
           "label": "Database password (required)",
-          "description": "Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Ryot can't reach its database."
+          "description": "Letters and numbers only, since it goes into a database URL. Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Ryot can't reach its database."
         },
         {
           "name": "RYOT_TMDB_TOKEN",
@@ -28360,7 +28360,7 @@
         "Media"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/snapotter-hq/SnapOtter/main/apps/web/public/logo-512.png",
+      "logo": "https://raw.githubusercontent.com/snapotter-hq/SnapOtter/main/apps/web/public/logo.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -28928,7 +28928,7 @@
         {
           "name": "SPLIIT_DB_PASSWORD",
           "label": "Database password (required)",
-          "description": "Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Spliit can't reach its database."
+          "description": "Letters and numbers only, since it goes into a database URL. Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Spliit can't reach its database."
         },
         {
           "name": "SPLIIT_PORT",
@@ -32156,7 +32156,7 @@
         "Project Management"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/chrisvel/tududi/main/public/icon-logo.png",
+      "logo": "https://raw.githubusercontent.com/chrisvel/tududi/main/public/apple-touch-icon.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -33729,7 +33729,7 @@
         "Analytics"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/muety/wakapi/master/static/assets/images/icon-512x512.png",
+      "logo": "https://raw.githubusercontent.com/muety/wakapi/master/static/assets/images/icon-192x192.png",
       "restart_policy": "unless-stopped",
       "env": [
         {
@@ -35306,7 +35306,7 @@
         {
           "name": "ZIPLINE_DB_PASSWORD",
           "label": "Database password (required)",
-          "description": "Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Zipline can't reach its database."
+          "description": "Letters and numbers only, since it goes into a database URL. Generate one with: openssl rand -hex 32. Keep it the same when you redeploy, or Zipline can't reach its database."
         },
         {
           "name": "ZIPLINE_PORT",
