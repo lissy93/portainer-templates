@@ -1,6 +1,125 @@
 {
   "entries": [
     {
+      "version": "v1.5.3",
+      "previous": "v1.5.2",
+      "date": "2026-12-04",
+      "templateCount": 899,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "AFFiNE",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "AnythingLLM",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "Bytebase",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "Casdoor",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "DbGate",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "Donetick",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "Flagsmith",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "Grist",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "KitchenOwl",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "Maintainerr",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "OmniTools",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "Ryot",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "SnapOtter",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "Spliit",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "Wakapi",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "Zipline",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "ezBookkeeping",
+          "fields": [
+            "logo"
+          ]
+        },
+        {
+          "title": "tududi",
+          "fields": [
+            "logo"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.2",
       "previous": "v1.5.1",
       "date": "2026-12-02",
