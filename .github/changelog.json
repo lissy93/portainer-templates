@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "version": "v1.5.4",
+      "previous": "v1.5.3",
+      "date": "2026-12-05",
+      "templateCount": 899,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Excaliself",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Stars Organizer",
+          "fields": [
+            "env"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.3",
       "previous": "v1.5.2",
       "date": "2026-12-04",
