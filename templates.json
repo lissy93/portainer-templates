@@ -7771,7 +7771,7 @@
       "type": 3,
       "title": "Excaliself",
       "name": "excaliself",
-      "description": "Self-hosted Excalidraw whiteboards for teams, with accounts, live collaboration, a shared team space, folders and search. Drawings are stored in Postgres. Source: https://github.com/maciekzygmunt/excaliself",
+      "description": "Self-hosted Excalidraw with live collaboration, accounts, a shared team space, folders and search. Drawings are stored in Postgres. Source: https://github.com/maciekzygmunt/excaliself",
       "categories": [
         "Productivity",
         "Drawing"
@@ -29240,7 +29240,7 @@
         {
           "name": "TAG",
           "label": "Version",
-          "default": "1.9.0"
+          "default": "1.10.0"
         },
         {
           "name": "PORT",
