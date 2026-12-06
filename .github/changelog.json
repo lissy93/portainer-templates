@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "version": "v1.5.5",
+      "previous": "v1.5.4",
+      "date": "2026-12-06",
+      "templateCount": 904,
+      "added": [
+        "Beaver Habit Tracker",
+        "Feishin",
+        "Part-DB",
+        "Warracker",
+        "Watcharr"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "SparkyFitness",
+          "fields": [
+            "logo"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.4",
       "previous": "v1.5.3",
       "date": "2026-12-05",
