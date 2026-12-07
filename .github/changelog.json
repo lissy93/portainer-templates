@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "version": "v1.5.6",
+      "previous": "v1.5.5",
+      "date": "2026-12-07",
+      "templateCount": 904,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Jellymeme",
+          "fields": [
+            "env"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.5",
       "previous": "v1.5.4",
       "date": "2026-12-06",
