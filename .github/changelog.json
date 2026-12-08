@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "v1.5.7",
+      "previous": "v1.5.6",
+      "date": "2026-12-08",
+      "templateCount": 906,
+      "added": [
+        "Teedy",
+        "transfer.sh"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": []
+    },
+    {
       "version": "v1.5.6",
       "previous": "v1.5.5",
       "date": "2026-12-07",
