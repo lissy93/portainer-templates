@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "version": "v1.5.8",
+      "previous": "v1.5.7",
+      "date": "2026-12-09",
+      "templateCount": 906,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "LibreDB Studio",
+          "fields": [
+            "description"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.7",
       "previous": "v1.5.6",
       "date": "2026-12-08",
