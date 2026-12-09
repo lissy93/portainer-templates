@@ -26,3 +26,4 @@ contrack, https://raw.githubusercontent.com/arvarik/contrack/main/portainer-temp
 life_console, https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/portainer/portainer-template.json, https://github.com/TJ-coding/life-console/, app
 
 sitewatcher, https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portainer-template.json, https://github.com/NikKurkov/sitewatcher/, app
+orderrestro, https://raw.githubusercontent.com/Raktim94/orderrestro-app-stores/main/portainer/templates.json, https://github.com/Raktim94/orderrestro-app-stores/, app
