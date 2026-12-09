@@ -104,6 +104,49 @@
       "restart_policy": "unless-stopped",
       "title": "LynxPrompt",
       "type": 3
+    },
+    {
+      "type": 1,
+      "title": "AI Relay",
+      "name": "ai-relay",
+      "description": "Lightweight personal multi-relay AI API gateway unifying OpenAI (/v1, /v1/responses), Claude (/v1/messages), and Gemini Native (/v1beta) with Tier failover, 429 cooldown, 402 quarantine, and unified balance probing.",
+      "categories": [
+        "AI",
+        "Tools"
+      ],
+      "platform": "linux",
+      "logo": "https://raw.githubusercontent.com/MoyuFamily/ai-relay/main/docs/assets/logo.png",
+      "image": "ghcr.io/moyufamily/ai-relay:3.3.2",
+      "ports": [
+        "3000:3000/tcp"
+      ],
+      "volumes": [
+        {
+          "container": "/app/data"
+        }
+      ],
+      "env": [
+        {
+          "name": "RELAY_DATA_DIR",
+          "label": "Data Directory",
+          "default": "/app/data",
+          "description": "Persistent storage path for config, logs, and usage stats"
+        },
+        {
+          "name": "RELAY_API_KEY",
+          "label": "Relay Access Key",
+          "default": "",
+          "description": "Optional client API key (auto-generated on first setup at /admin if blank)"
+        },
+        {
+          "name": "ENABLE_SELF_HOSTED_CRON",
+          "label": "Background Probes & Reports",
+          "default": "true",
+          "description": "Enable scheduled balance probing and health checks"
+        }
+      ],
+      "restart_policy": "unless-stopped",
+      "note": "Open http://<host>:3000/admin after startup to initialize your access key and add upstream API providers. Live demo: https://airelay.moyuday.com/demo"
     }
   ],
   "version": "3"
