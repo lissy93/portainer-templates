@@ -129,17 +129,20 @@
         {
           "name": "RELAY_DATA_DIR",
           "label": "Data Directory",
-          "default": "/app/data"
+          "default": "/app/data",
+          "description": "Persistent storage path for config, logs, and usage stats"
         },
         {
           "name": "RELAY_API_KEY",
-          "label": "Relay Access Key (optional, auto-generated at /admin if blank)",
-          "default": ""
+          "label": "Relay Access Key",
+          "default": "",
+          "description": "Optional client API key (auto-generated on first setup at /admin if blank)"
         },
         {
           "name": "ENABLE_SELF_HOSTED_CRON",
-          "label": "Enable Background Probes & Reports",
-          "default": "true"
+          "label": "Background Probes & Reports",
+          "default": "true",
+          "description": "Enable scheduled balance probing and health checks"
         }
       ],
       "restart_policy": "unless-stopped",
