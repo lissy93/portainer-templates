@@ -26,3 +26,4 @@ contrack, https://raw.githubusercontent.com/arvarik/contrack/main/portainer-temp
 life_console, https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/portainer/portainer-template.json, https://github.com/TJ-coding/life-console/, app
 
 sitewatcher, https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portainer-template.json, https://github.com/NikKurkov/sitewatcher/, app
+fontego, https://raw.githubusercontent.com/fontego-ai/app-stores/main/portainer/portainer-template.json, https://github.com/fontego-ai/fontego-app/, app
