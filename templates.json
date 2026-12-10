@@ -27636,8 +27636,8 @@
     },
     {
       "type": 3,
-      "title": "Seawise.io Client",
-      "description": "Share self-hosted apps with family and friends, no port forwarding. Client for the Seawise.io service (free account required).",
+      "title": "Seawise.io Agent",
+      "description": "Share self-hosted apps with family and friends, no port forwarding. The Seawise.io Agent (free account required).",
       "categories": [
         "Networking"
       ],
@@ -27647,7 +27647,7 @@
         "url": "https://github.com/seawise-io/seawise-client",
         "stackfile": "deploy/portainer/docker-compose.yml"
       },
-      "note": "Uses host networking so the client can reach apps on this host at localhost:PORT. Open <code>http://&lt;your-host&gt;:8082</code> and set a password within 5 minutes of the container starting. Requires a free account at <a href=\"https://seawise.io\" target=\"_blank\">seawise.io</a>.",
+      "note": "To add an app on this host, use the host's LAN IP or host.docker.internal. Open <code>http://&lt;your-host&gt;:8082</code> and set a password within 5 minutes of the container starting. Requires a free account at <a href=\"https://seawise.io\" target=\"_blank\">seawise.io</a>.",
       "maintainer": "https://github.com/seawise-io/seawise-client/",
       "id": 710
     },
