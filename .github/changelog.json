@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "version": "v1.5.9",
+      "previous": "v1.5.8",
+      "date": "2026-12-10",
+      "templateCount": 906,
+      "added": [
+        "Seawise.io Agent"
+      ],
+      "removed": [
+        "Seawise.io Client"
+      ],
+      "renamed": [],
+      "updated": []
+    },
+    {
       "version": "v1.5.8",
       "previous": "v1.5.7",
       "date": "2026-12-09",
