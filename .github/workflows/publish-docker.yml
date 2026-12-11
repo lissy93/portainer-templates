@@ -74,7 +74,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: 🚦 Check Registry Status
-        uses: crazy-max/ghaction-docker-status@8924b6134452fab7da5c3fdf17f5c4befd1fc244 # v4
+        uses: crazy-max/ghaction-docker-status@a54d97ec46d198f685af504cd5fa9f7a90bed876 # v4
 
       - name: ⚒️ Build and push
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
