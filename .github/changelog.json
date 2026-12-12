@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "version": "v1.5.10",
+      "previous": "v1.5.9",
+      "date": "2026-12-12",
+      "templateCount": 908,
+      "added": [
+        "LibreChat",
+        "OneDev"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Jellymeme",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "Jellystat",
+          "fields": [
+            "description",
+            "env",
+            "logo",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.9",
       "previous": "v1.5.8",
       "date": "2026-12-10",
