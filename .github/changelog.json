@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "version": "v1.5.11",
+      "previous": "v1.5.10",
+      "date": "2026-12-13",
+      "templateCount": 912,
+      "added": [
+        "Ech0",
+        "Mail Archiver",
+        "SnappyMail",
+        "WBO"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "AI Marketplace Monitor",
+          "fields": [
+            "note"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.10",
       "previous": "v1.5.9",
       "date": "2026-12-12",
