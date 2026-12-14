@@ -1,7 +1,4 @@
-# Open Quality Hub - Quality Engineering & Test Management Platform
-# https://github.com/saadfikri/OpenQualityHub
-# AGPL-3.0 | Self-hosted | Java/Spring Boot + React + PostgreSQL
-
+# https://github.com/saadfikri/OpenQualityHub — AGPL-3.0
 services:
   openqualityhub:
     image: openqualityhub/openqualityhub:latest
@@ -11,8 +8,10 @@ services:
     environment:
       - DATABASE_URL=jdbc:postgresql://postgres:5432/openqualityhub
       - DATABASE_USERNAME=oqh
-      - DATABASE_PASSWORD=${OQH_DB_PASSWORD:-changeme}
-      - JWT_SECRET=${OQH_JWT_SECRET:-change-this-to-a-random-secret-min-32-chars}
+      - DATABASE_PASSWORD=${OQH_DB_PASSWORD:?set OQH_DB_PASSWORD}
+      - JWT_SECRET=${OQH_JWT_SECRET:?set OQH_JWT_SECRET}
+      - SPRING_PROFILES_ACTIVE=production
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
     depends_on:
       postgres:
         condition: service_healthy
@@ -23,7 +22,7 @@ services:
     environment:
       - POSTGRES_DB=openqualityhub
       - POSTGRES_USER=oqh
-      - POSTGRES_PASSWORD=${OQH_DB_PASSWORD:-changeme}
+      - POSTGRES_PASSWORD=${OQH_DB_PASSWORD:?set OQH_DB_PASSWORD}
     volumes:
       - oqh-postgres-data:/var/lib/postgresql/data
     healthcheck:
