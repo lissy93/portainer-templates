@@ -27,3 +27,4 @@ life_console, https://raw.githubusercontent.com/TJ-coding/life-console/main/pack
 
 sitewatcher, https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portainer-template.json, https://github.com/NikKurkov/sitewatcher/, app
 leaka, https://raw.githubusercontent.com/Ary0520/Leaka-AI/main/deploy/portainer-template.json, https://github.com/Ary0520/Leaka-AI/, app
+openathlete, https://raw.githubusercontent.com/openathleteorg/openathlete/main/deploy/portainer/portainer-template.json, https://github.com/openathleteorg/openathlete/, app
