@@ -1,6 +1,25 @@
 {
   "entries": [
     {
+      "version": "v1.5.12",
+      "previous": "v1.5.11",
+      "date": "2026-12-14",
+      "templateCount": 913,
+      "added": [
+        "Leaka"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Stars Organizer",
+          "fields": [
+            "env"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.11",
       "previous": "v1.5.10",
       "date": "2026-12-13",
