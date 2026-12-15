@@ -454,7 +454,7 @@ Go through this before you submit.
    The name has to be unique, start with a lowercase letter or number, and only use lowercase letters, numbers, `_` and `-`.
 3. If your app already has a copy in one of the files in [`sources/local/`](../sources/local), remove that entry in the same PR, along with any entry for it in [`overrides.json`](../overrides.json). Otherwise the old copy keeps winning and your updates never show up.
 4. Open a PR here.
-5. You must fill in the [PR Template](https://github.com/lissy93/portainer-templates/blob/main/.github/PULL_REQUEST_TEMPLATE.md) in full.
+5. You must fill in the [PR Template](https://github.com/lissy93/portainer-templates/blob/main/.github/PULL_REQUEST_TEMPLATE.md) in full, and meet the [requirements](CONTRIBUTING.md#requirements). A bot checks your PR and comments if anything's missing.
 
 Once it's merged, you can edit the template in your own repo whenever you like, and changes show up here within a day. Keep the URL pointing at a branch rather than a tag or a commit.
 
