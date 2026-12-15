@@ -55,9 +55,33 @@ Before I merge the PR, I check that:
 - PR template needs to be completed, and contributing guidelines followed.
 -->
 
-> [!IMPORTANT]
-> ✏️ You must fill in the PR template in full<br>
-> 🌟 Please star the repo before submitting a new template PR
+### Requirements
+
+Every PR that adds an app gets checked against this list by our bot, which comments if anything needs fixing. A maintainer still has the final say.
+
+**The PR**
+- The [PR template](PULL_REQUEST_TEMPLATE.md) is filled in, with every box ticked
+- You've deployed it from Portainer yourself, and say which Portainer version you used
+- There's a screenshot of it running, after deploying it from Portainer
+- It adds one app
+- It doesn't edit `templates.json`
+- You've starred the repo 🌟
+
+**The app**
+- It's open source, with a license GitHub recognises
+- Its repo is public on GitHub, and linked from the template or `sources.csv`
+- The repo is at least 6 months old, and not archived
+- It has a `SECURITY.md`, or private vulnerability reporting turned on
+- It's still maintained, with commits in the last 3 months
+- Ideally it has releases, and some users (around 50 stars)
+- For an app source, it's your own app
+
+**The template**
+- It passes `python3 lib/validate_sources.py <your URL>`
+- It uses the app's own image, with a `linux/amd64` build
+- Its logo loads
+- No default passwords or secrets
+- Privileged mode or the Docker socket only if the app can't work without them, explained in the note
 
 ## Adding a template list
 

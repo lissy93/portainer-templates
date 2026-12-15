@@ -296,20 +296,24 @@ def check_logo(result, url):
         return result.warn(f'logo is served as {kind or "an unknown type"}, not an image')
     log.info('✓ Logo loads')
 
+def image_arches(image):
+    """The linux architectures an image is built for, read from its registry without pulling it"""
+    inspect = ['docker', 'buildx', 'imagetools', 'inspect', '--format']
+    # Just the index, as registries count every manifest fetched as a pull
+    index = json.loads(run(*inspect, '{{json .Manifest}}', image, timeout=120))
+    if 'manifests' in index:
+        platforms = [m.get('platform') or {} for m in index['manifests']]
+    else:  # a single-arch image only names its arch in its config
+        platforms = [json.loads(run(*inspect, '{{json .Image}}', image, timeout=120))]
+    return sorted({p.get('architecture') for p in platforms if p.get('os') == 'linux'})
+
 def check_image(result, image):
     """The image needs an amd64 build, and ideally arm64 too, for Pis"""
-    inspect = ['docker', 'buildx', 'imagetools', 'inspect', '--format']
     try:
-        # Just the index, as registries count every manifest fetched as a pull
-        index = json.loads(run(*inspect, '{{json .Manifest}}', image, timeout=120))
-        if 'manifests' in index:
-            platforms = [m.get('platform') or {} for m in index['manifests']]
-        else:  # a single-arch image only names its arch in its config
-            platforms = [json.loads(run(*inspect, '{{json .Image}}', image, timeout=120))]
+        arches = image_arches(image)
     except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as err:
         verb = 'checked' if rate_limited(err) else 'found'
         return result.error(f'image {image} can\'t be {verb} ({reason(err)})')
-    arches = sorted({p.get('architecture') for p in platforms if p.get('os') == 'linux'})
     log.info(f'✓ Found {image}, built for {", ".join(arches) or "nothing on linux"}')
     if 'amd64' not in arches:
         result.error(f'image {image} has no amd64 build, only {", ".join(arches) or "none"}')
