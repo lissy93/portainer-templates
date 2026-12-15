@@ -1,0 +1,64 @@
+# Checks PRs against the requirements in CONTRIBUTING.md, and has Liss-Bot comment
+# with anything that needs fixing, updating it as the PR changes.
+#
+# pull_request_target lets it comment on fork PRs. That's only safe as it never checks
+# out or runs the PR's code, just reads its files through the API. Keep it that way.
+name: 🤖 PR Review
+
+on:
+  pull_request_target: # zizmor: ignore[dangerous-triggers] never checks out or runs the PR's code
+    branches: [main]
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    name: 🤖 Review
+    # Not for drafts, bots, or anyone who can merge already
+    if: >-
+      !github.event.pull_request.draft
+      && github.event.pull_request.user.type != 'Bot'
+      && github.event.pull_request.author_association != 'OWNER'
+      && github.event.pull_request.author_association != 'MEMBER'
+      && github.event.pull_request.author_association != 'COLLABORATOR'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read # to read the PR and its files
+    steps:
+      # main, not the PR (pull_request_target's default, so don't add a ref here)
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.x'
+
+      - name: Install dependencies
+        run: pip install -r lib/requirements.txt
+
+      # Fails when a requirement isn't met. Gets the read-only token
+      - name: Check the PR
+        working-directory: lib
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: python -m pr_review --out "$RUNNER_TEMP/review.json"
+
+      # Runs even when the checks fail, so the comment can say why. Only step with the bot's token
+      - name: Comment on the PR
+        if: ${{ !cancelled() }}
+        working-directory: lib
+        env:
+          GITHUB_TOKEN: ${{ secrets.BOT_TOKEN }}
+        run: python -m pr_review.post "$RUNNER_TEMP/review.json"
