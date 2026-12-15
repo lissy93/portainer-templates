@@ -189,6 +189,63 @@
           "container": "/usr/share/elasticsearch/data"
         }
       ]
+    },
+    {
+      "categories": [
+        "Development",
+        "Tools",
+        "Productivity"
+      ],
+      "description": "Lightweight, zero-dependency TypeScript inbound webhook receiver and B2B lead/company sync service for Autotouch AI with HMAC-SHA256 verification and dry-run preview mode. Source: https://github.com/Autotouch-AI/autotouch-webhook-starter",
+      "env": [
+        {
+          "default": "8080",
+          "description": "HTTP listening port inside the container.",
+          "label": "Port",
+          "name": "PORT"
+        },
+        {
+          "default": "",
+          "description": "Scoped Autotouch Developer API key (leads:read, leads:write, companies:read, companies:write). Leave blank to boot in dry-run preview mode.",
+          "label": "Autotouch API Key",
+          "name": "AUTOTOUCH_API_KEY"
+        },
+        {
+          "default": "https://app.autotouch.ai/api",
+          "description": "Autotouch AI REST API base URL.",
+          "label": "Autotouch API Base URL",
+          "name": "AUTOTOUCH_API_BASE_URL"
+        },
+        {
+          "default": "",
+          "description": "Optional HMAC-SHA256 secret to verify X-Autotouch-Signature / X-Webhook-Signature headers.",
+          "label": "Webhook Signing Secret",
+          "name": "WEBHOOK_SIGNING_SECRET"
+        },
+        {
+          "default": "true",
+          "description": "Automatically look up or create company records when a company domain or name is present.",
+          "label": "Sync Companies",
+          "name": "SYNC_COMPANIES"
+        },
+        {
+          "default": "false",
+          "description": "Force dry-run preview mode even when AUTOTOUCH_API_KEY is configured.",
+          "label": "Dry Run Mode",
+          "name": "DRY_RUN"
+        }
+      ],
+      "image": "ghcr.io/autotouch-ai/autotouch-webhook-starter:0.1.0",
+      "logo": "https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/brand/icon-1024x1024.png",
+      "name": "autotouch-webhook-starter",
+      "note": "Boots in dry-run preview mode with an interactive webhook tester at / and JSON health check at /api/health when AUTOTOUCH_API_KEY is blank. Add a scoped Developer API key from Autotouch AI when ready for live lead and company sync.",
+      "platform": "linux",
+      "ports": [
+        "8080:8080/tcp"
+      ],
+      "restart_policy": "unless-stopped",
+      "title": "Autotouch Webhook Starter",
+      "type": 1
     }
   ],
   "version": "3"
