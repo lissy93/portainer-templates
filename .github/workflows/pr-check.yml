@@ -181,7 +181,7 @@ jobs:
         run: pip install -r lib/requirements.txt
 
       - name: Byte-compile lib scripts
-        run: python -m py_compile lib/*.py
+        run: python -m py_compile lib/*.py lib/pr_review/*.py
 
       - name: Check Schema.json is a valid Draft-07 schema
         run: |
