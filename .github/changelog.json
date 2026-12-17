@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "version": "v1.5.14",
+      "previous": "v1.5.13",
+      "date": "2026-12-17",
+      "templateCount": 917,
+      "added": [
+        "NodeBB",
+        "Zabbix MCP Server",
+        "evcc"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": []
+    },
+    {
       "version": "v1.5.13",
       "previous": "v1.5.12",
       "date": "2026-12-15",
