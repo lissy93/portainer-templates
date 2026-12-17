@@ -29,3 +29,5 @@ sitewatcher, https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portai
 leaka, https://raw.githubusercontent.com/Ary0520/Leaka-AI/main/deploy/portainer-template.json, https://github.com/Ary0520/Leaka-AI/, app
 fontego, https://raw.githubusercontent.com/fontego-ai/app-stores/main/portainer/portainer-template.json, https://github.com/fontego-ai/fontego-app/, app
 zabbix_mcp_server, https://raw.githubusercontent.com/initMAX/zabbix-mcp-server/main/deploy/portainer-template.json, https://github.com/initMAX/zabbix-mcp-server/, app
+
+lead_follow_up_board, https://raw.githubusercontent.com/faasss/lead-follow-up-board/main/deploy/portainer/portainer-template.json, https://github.com/faasss/lead-follow-up-board/, app
