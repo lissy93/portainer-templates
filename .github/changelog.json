@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "v1.5.15",
+      "previous": "v1.5.14",
+      "date": "2026-12-19",
+      "templateCount": 919,
+      "added": [
+        "Local Deep Research",
+        "Reitti"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": []
+    },
+    {
       "version": "v1.5.14",
       "previous": "v1.5.13",
       "date": "2026-12-17",
