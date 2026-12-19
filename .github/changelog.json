@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "v1.5.16",
+      "previous": "v1.5.15",
+      "date": "2026-12-19",
+      "templateCount": 919,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Aldine",
+          "fields": [
+            "logo",
+            "repository"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.15",
       "previous": "v1.5.14",
       "date": "2026-12-19",
