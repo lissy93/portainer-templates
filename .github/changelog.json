@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "v1.5.17",
+      "previous": "v1.5.16",
+      "date": "2026-12-21",
+      "templateCount": 921,
+      "added": [
+        "GLPI",
+        "phpIPAM"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": []
+    },
+    {
       "version": "v1.5.16",
       "previous": "v1.5.15",
       "date": "2026-12-19",
