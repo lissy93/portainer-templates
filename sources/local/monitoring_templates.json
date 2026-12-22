@@ -129,12 +129,18 @@
           "label": "Public URL",
           "default": "http://localhost:4000",
           "description": "URL people use to reach SolidPing. Used in links and notifications."
+        },
+        {
+          "name": "SP_ADMIN_PASSWORD",
+          "label": "Initial admin password",
+          "default": "",
+          "description": "Password for the first login, changed right after it. Leave empty to get a random one, printed once in the container log."
         }
       ],
       "image": "ghcr.io/fclairamb/solidping:latest",
       "logo": "https://raw.githubusercontent.com/fclairamb/solidping/main/res/logo_256.png",
       "name": "solidping",
-      "note": "Open <code>http://&lt;your-host&gt;:4000</code>. First login: <code>admin@solidping.io</code> / <code>solidpass</code>, organization <code>default</code>. You are asked to set a new password right away. The SQLite database and uploads live in the <code>/data</code> volume. No secret is needed to start. Configuration: <a href=\"https://docs.solidping.io/configuration/\">docs.solidping.io</a>",
+      "note": "Open <code>http://&lt;your-host&gt;:4000</code>. First login: <code>admin@solidping.io</code>, organization <code>default</code>, with the initial admin password you set. If you left it empty, a random one is printed once in the container log, on the <code>First login</code> line. You are asked to set a new password right away. The SQLite database and uploads live in the <code>/data</code> volume. No secret is needed to start. Configuration: <a href=\"https://docs.solidping.io/configuration/\">docs.solidping.io</a>",
       "platform": "linux",
       "ports": [
         "4000:4000/tcp"
