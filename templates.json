@@ -27946,6 +27946,12 @@
           "description": "specify a timezone to use, see this [list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List)."
         },
         {
+          "name": "SEALSKIN_SESSION_ISOLATION",
+          "label": "SEALSKIN_SESSION_ISOLATION",
+          "default": "false",
+          "description": "Serve sessions on the web app's own origin, `true` gives each session its own subdomain which needs wildcard DNS and a certificate."
+        },
+        {
           "name": "HOST_URL",
           "label": "HOST_URL",
           "default": "IP or subdomain.domain.com",
