@@ -104,6 +104,46 @@
       "restart_policy": "unless-stopped",
       "title": "LynxPrompt",
       "type": 3
+    },
+        {
+      "categories": [
+        "AI"
+      ],
+      "description": "Self-hosted workspace for AI coding bots. Run a team of bots in one web app, with spaces, handoffs, approvals and routines. You need a Claude, Codex or Grok login, or an API key, to use it. No telemetry.",
+      "env": [
+        {
+          "description": "Set a long random token. You use it to sign in to kwant. Keep it secret.",
+          "label": "Sign-in token",
+          "name": "KWNT_API_TOKEN"
+        },
+        {
+          "default": "",
+          "description": "Optional. Comma separated origins allowed to open WebSocket connections, for example https://kwant.example.com. Leave blank for same origin only.",
+          "label": "Allowed origins",
+          "name": "KWNT_ALLOWED_ORIGINS"
+        },
+        {
+          "default": "Etc/UTC",
+          "label": "Timezone",
+          "name": "TZ"
+        }
+      ],
+      "image": "ghcr.io/alexsergivan/kwnt:0.12.34",
+      "logo": "https://kwant.si/apple-touch-icon.png",
+      "name": "kwant",
+      "note": "Sign in with the token you set in KWNT_API_TOKEN. You also need a Claude, Codex or Grok login, or an API key. Data is stored in the /data volume, so keep that volume when you update. If you put kwant behind a reverse proxy, allow WebSockets and set KWNT_ALLOWED_ORIGINS to your public origin.",
+      "platform": "linux",
+      "ports": [
+        "8799:8799/tcp"
+      ],
+      "restart_policy": "unless-stopped",
+      "title": "kwant",
+      "type": 1,
+      "volumes": [
+        {
+          "container": "/data"
+        }
+      ]
     }
   ],
   "version": "3"
