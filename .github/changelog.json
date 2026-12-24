@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "version": "v1.5.20",
+      "previous": "v1.5.19",
+      "date": "2026-12-24",
+      "templateCount": 921,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "OpenTodo",
+          "fields": [
+            "note"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.19",
       "previous": "v1.5.18",
       "date": "2026-12-22",
