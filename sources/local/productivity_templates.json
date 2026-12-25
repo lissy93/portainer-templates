@@ -402,6 +402,37 @@
       "restart_policy": "unless-stopped",
       "title": "Aldine",
       "type": 3
+    },
+    {
+      "categories": [
+        "Productivity",
+        "Documents",
+        "Security"
+      ],
+      "description": "Air-gapped client-side PDF toolkit, forensic privacy auditor, and ISO 14289-1 (PDF/UA) inspector enforcing CSP connect-src 'none' and IETF Client-Only-Processing. Source: https://github.com/utilvo/utilvo-pdf",
+      "env": [
+        {
+          "default": "false",
+          "label": "Disable IPv6 (set true on IPv4-only hosts)",
+          "name": "DISABLE_IPV6"
+        },
+        {
+          "default": "false",
+          "label": "Send X-Robots-Tag: noindex, nofollow",
+          "name": "DISABLE_INDEXING"
+        }
+      ],
+      "image": "ghcr.io/utilvo/utilvo-pdf:1.0.0",
+      "logo": "https://raw.githubusercontent.com/utilvo/utilvo-pdf/main/public/favicon.svg",
+      "name": "utilvo-pdf",
+      "note": "Open <code>http://&lt;your-host&gt;:8080</code>. Runs 100% locally in browser memory on non-root Alpine Nginx with zero uploads and zero external requests. Documentation &amp; privacy audit methodology: <a href=\"https://utilvo.com/research/browser-vs-server-pdf-audit\" target=\"_blank\">utilvo.com/research/browser-vs-server-pdf-audit</a>",
+      "platform": "linux",
+      "ports": [
+        "8080:8080/tcp"
+      ],
+      "restart_policy": "unless-stopped",
+      "title": "Utilvo Local PDF",
+      "type": 1
     }
   ],
   "version": "3"
