@@ -1,6 +1,984 @@
 {
   "entries": [
     {
+      "version": "v1.5.21",
+      "previous": "v1.5.20",
+      "date": "2026-12-25",
+      "templateCount": 926,
+      "added": [
+        "Certimate",
+        "Databasus",
+        "Dossier",
+        "Homelable",
+        "Pulse"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "2FAuth",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "AFFiNE",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "AnythingLLM",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Apache Answer",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Beaver Habit Tracker",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "BentoPDF",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "Bytebase",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Casdoor",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "ChartDB",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "Cloudreve",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "CommaFeed",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "ConvertX",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "CyberChef",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "DbGate",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Dolibarr",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Donetick",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Easy!Appointments",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Ech0",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "EspoCRM",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Etherpad",
+          "fields": [
+            "env",
+            "logo",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Feishin",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "Firefly III",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Flagsmith",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "GLPI",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Grist",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Halo",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Jellymeme",
+          "fields": [
+            "description",
+            "env",
+            "note"
+          ]
+        },
+        {
+          "title": "Jellystat",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "JupyterLab",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Kanboard",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Kaneo",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Kener",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "KitchenOwl",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Langflow",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "LibreChat",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "LibreTranslate",
+          "fields": [
+            "repository"
+          ]
+        },
+        {
+          "title": "LinkAce",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Livebook",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Local Deep Research",
+          "fields": [
+            "repository"
+          ]
+        },
+        {
+          "title": "LubeLogger",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Mail Archiver",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Maintainerr",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Mathesar",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Mermaid Live Editor",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "MyIP",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "NocoBase",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "NodeBB",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Nogon",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "NoteDiscovery",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "OmniTools",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "OneDev",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Open Notebook",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "OpenList",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Opengist",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Paperless-AI",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Papra",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Part-DB",
+          "fields": [
+            "env",
+            "logo",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Password Pusher",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "PicoShare",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "PlantUML Server",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "PsiTransfer",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "RSS-Bridge",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "RSSHub",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "Readeck",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Reitti",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "RustFS",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Ryot",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Seerr",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "SiYuan",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "SillyTavern",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "SilverBullet",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "SnapOtter",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "SnappyMail",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Snipe-IT",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "SparkyFitness",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Spliit",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Spoolman",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Super Productivity",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "Sure",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "TREK",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Teable",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Teedy",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Termix",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Tolgee",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "USCIS Tracker",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "Verdaccio",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "WBO",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Wakapi",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Wallos",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Warracker",
+          "fields": [
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Watcharr",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "Wishlist",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "YOURLS",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Yamtrack",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "Zipline",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "copyparty",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "drawDB",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type"
+          ]
+        },
+        {
+          "title": "evcc",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "ezBookkeeping",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "flatnotes",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "jotty·page",
+          "fields": [
+            "env",
+            "image",
+            "note",
+            "ports",
+            "repository",
+            "type",
+            "volumes"
+          ]
+        },
+        {
+          "title": "marimo",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "phpIPAM",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "transfer.sh",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        },
+        {
+          "title": "tududi",
+          "fields": [
+            "env",
+            "note",
+            "repository"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.20",
       "previous": "v1.5.19",
       "date": "2026-12-24",
