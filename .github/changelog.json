@@ -1,6 +1,609 @@
 {
   "entries": [
     {
+      "version": "v1.5.22",
+      "previous": "v1.5.21",
+      "date": "2026-12-26",
+      "templateCount": 937,
+      "added": [
+        "FreshRSS (stack)",
+        "Freshrss (container)",
+        "Gitea (container)",
+        "Gitea (stack)",
+        "Gotify (container)",
+        "Gotify (stack)",
+        "Healthchecks (stack)",
+        "Homebox (stack)",
+        "Mealie (container)",
+        "Mealie (stack)",
+        "Pinry",
+        "Rustrak",
+        "Trilium Notes",
+        "linkding (stack)",
+        "openGym"
+      ],
+      "removed": [
+        "Freshrss",
+        "Gitea",
+        "Gotify",
+        "Mealie"
+      ],
+      "renamed": [
+        {
+          "from": "Healthchecks",
+          "to": "Healthchecks (container)"
+        },
+        {
+          "from": "Homebox",
+          "to": "Homebox (container)"
+        },
+        {
+          "from": "Linkding",
+          "to": "Linkding (container)"
+        }
+      ],
+      "updated": [
+        {
+          "title": "2FAuth",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "AFFiNE",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "AnythingLLM",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Apache Answer",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Bytebase",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Casdoor",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Certimate",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "ChartDB",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "CommaFeed",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Databasus",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Dolibarr",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Donetick",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Dossier",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Easy!Appointments",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Ech0",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "EspoCRM",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Excalidraw",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Feishin",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Flagsmith",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "GLPI",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Grist",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Homelable",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Jellystat",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "JupyterLab",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Kaneo",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Karakeep",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Kener",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Kumbara",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "Langflow",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "LibreChat",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "LibreTranslate",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "LinkAce",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Local Deep Research",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Mail Archiver",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Maintainerr",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Mathesar",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Memos",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Mermaid Live Editor",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Miniflux",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "MyIP",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "N8n (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "NocoBase",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "NocoDB",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Node-Red",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "NodeBB",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Nogon",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "NoteDiscovery",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "OneDev",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Open Notebook",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "OpenList",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Opengist",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Paperless NGX",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Paperless-AI",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Part-DB",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "PicoShare",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Pulse",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "RSS-Bridge",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Reitti",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "RustFS",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Ryot",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "SearXNG (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "SearXNG (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "SillyTavern",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "SilverBullet",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "SnapOtter",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "SnappyMail",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Snipe-IT",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "SparkyFitness",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Stirling-PDF",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Sure",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Syncthing (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Syncthing (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "TREK",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Teable",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Teedy",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Tolgee",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Umami",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Uptime Kuma (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Uptime Kuma (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Verdaccio",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Vikunja",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "WBO",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Warracker",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "YOURLS",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "Yamtrack",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "drawDB",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "evcc",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "jotty·page",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "marimo",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "n8n (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "phpIPAM",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "transfer.sh",
+          "fields": [
+            "note"
+          ]
+        },
+        {
+          "title": "tududi",
+          "fields": [
+            "note"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.21",
       "previous": "v1.5.20",
       "date": "2026-12-25",
