@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "version": "v1.5.24",
+      "previous": "v1.5.23",
+      "date": "2026-12-28",
+      "templateCount": 939,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "LibreDB Studio",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "ManaWG",
+          "fields": [
+            "logo"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.23",
       "previous": "v1.5.22",
       "date": "2026-12-27",
