@@ -16049,7 +16049,7 @@
         {
           "name": "STORAGE_PROVIDER",
           "label": "Where saved connections are kept",
-          "description": "sqlite keeps them in the volume below, so they survive the container being recreated. The alternatives are local, which keeps them in the browser instead, so a volume backup holds none of them, and postgres for a shared server.",
+          "description": "sqlite keeps them in the volume below, so they survive the container being recreated. The alternatives are local, which keeps them in the browser instead, so a volume backup holds none of them, libredb, which keeps them in a LibreDB database file in the same volume, and postgres for a shared server.",
           "default": "sqlite",
           "preset": true
         },
@@ -17814,7 +17814,7 @@
         "Self Hosted"
       ],
       "platform": "linux",
-      "logo": "https://raw.githubusercontent.com/Abuarchiv/manawg/main/apps/web/public/icon-512.png?v=4",
+      "logo": "https://raw.githubusercontent.com/Abuarchiv/manawg/main/apps/web/public/icon-512.png?v=6",
       "restart_policy": "unless-stopped",
       "repository": {
         "url": "https://github.com/Abuarchiv/manawg",
