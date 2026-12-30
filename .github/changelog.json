@@ -1,6 +1,77 @@
 {
   "entries": [
     {
+      "version": "v1.5.25",
+      "previous": "v1.5.24",
+      "date": "2026-12-30",
+      "templateCount": 942,
+      "added": [
+        "Joplin Server",
+        "Semaphore UI",
+        "Vestigo"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Ghost (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Ghost (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Matomo",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Ryot",
+          "fields": [
+            "env",
+            "logo",
+            "note"
+          ]
+        },
+        {
+          "title": "SFTPGo",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Sealskin",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "Stars Organizer",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "WordPress (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "WordPress (swarm)",
+          "fields": [
+            "description"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.24",
       "previous": "v1.5.23",
       "date": "2026-12-28",
