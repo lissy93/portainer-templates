@@ -29,3 +29,4 @@ leaka, https://raw.githubusercontent.com/Ary0520/Leaka-AI/main/deploy/portainer-
 fontego, https://raw.githubusercontent.com/fontego-ai/app-stores/main/portainer/portainer-template.json, https://github.com/fontego-ai/fontego-app/, app
 zabbix_mcp_server, https://raw.githubusercontent.com/initMAX/zabbix-mcp-server/main/deploy/portainer-template.json, https://github.com/initMAX/zabbix-mcp-server/, app
 webssh, https://raw.githubusercontent.com/bifrost0x/webssh/main/portainer-template.json, https://github.com/bifrost0x/webssh/, app
+bharatbox, https://raw.githubusercontent.com/itspsr/bharatbox/main/portainer-template.json, https://github.com/itspsr/bharatbox/, app
