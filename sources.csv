@@ -24,8 +24,8 @@ ferret, https://raw.githubusercontent.com/ferret-project/ferret/main/contrib/por
 excaliself, https://raw.githubusercontent.com/maciekzygmunt/excaliself/main/portainer-template.json, https://github.com/maciekzygmunt/excaliself/, app
 contrack, https://raw.githubusercontent.com/arvarik/contrack/main/portainer-template.json, https://github.com/arvarik/contrack/, app
 life_console, https://raw.githubusercontent.com/TJ-coding/life-console/main/packaging/portainer/portainer-template.json, https://github.com/TJ-coding/life-console/, app
-
 sitewatcher, https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/portainer-template.json, https://github.com/NikKurkov/sitewatcher/, app
 leaka, https://raw.githubusercontent.com/Ary0520/Leaka-AI/main/deploy/portainer-template.json, https://github.com/Ary0520/Leaka-AI/, app
 fontego, https://raw.githubusercontent.com/fontego-ai/app-stores/main/portainer/portainer-template.json, https://github.com/fontego-ai/fontego-app/, app
 zabbix_mcp_server, https://raw.githubusercontent.com/initMAX/zabbix-mcp-server/main/deploy/portainer-template.json, https://github.com/initMAX/zabbix-mcp-server/, app
+webssh, https://raw.githubusercontent.com/bifrost0x/webssh/main/portainer-template.json, https://github.com/bifrost0x/webssh/, app
