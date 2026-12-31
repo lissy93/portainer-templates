@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "version": "v1.5.26",
+      "previous": "v1.5.25",
+      "date": "2026-12-31",
+      "templateCount": 939,
+      "added": [
+        "WebSSH"
+      ],
+      "removed": [
+        "Jellymeme",
+        "Kumbara",
+        "USCIS Tracker",
+        "Wishlist"
+      ],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Stars Organizer",
+          "fields": [
+            "env"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.25",
       "previous": "v1.5.24",
       "date": "2026-12-30",
