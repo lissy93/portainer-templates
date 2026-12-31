@@ -1,6 +1,78 @@
 {
   "entries": [
     {
+      "version": "v1.5.27",
+      "previous": "v1.5.26",
+      "date": "2026-12-31",
+      "templateCount": 940,
+      "added": [
+        "MeTube (stack)"
+      ],
+      "removed": [],
+      "renamed": [
+        {
+          "from": "MeTube",
+          "to": "MeTube (container)"
+        }
+      ],
+      "updated": [
+        {
+          "title": "Grafana",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Immich",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Jenkins (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Jenkins (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Metabase",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Nextcloud (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Nextcloud (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Nextcloud (swarm)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Open WebUI",
+          "fields": [
+            "description"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.5.26",
       "previous": "v1.5.25",
       "date": "2026-12-31",
