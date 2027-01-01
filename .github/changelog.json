@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "version": "v1.6.2",
+      "previous": "v1.6.1",
+      "date": "2027-01-01",
+      "templateCount": 958,
+      "added": [
+        "Mediary Scout"
+      ],
+      "removed": [],
+      "renamed": [],
+      "updated": []
+    },
+    {
       "version": "v1.6.1",
       "previous": "v1.6.0",
       "date": "2027-01-01",
