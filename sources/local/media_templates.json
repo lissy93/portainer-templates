@@ -307,6 +307,48 @@
           "container": "/config"
         }
       ]
+    },
+    {
+      "categories": [
+        "Media",
+        "Video"
+      ],
+      "description": "Organize movies and TV shows from cloud drives in a self-hosted media library and track new episodes. Source: https://github.com/fancydirty/mediary-scout",
+      "env": [
+        {
+          "default": "127.0.0.1",
+          "description": "Use the Docker host's private LAN address for access from other trusted devices.",
+          "label": "Web bind address",
+          "name": "WEB_BIND_ADDRESS"
+        },
+        {
+          "default": "3000",
+          "description": "Host port for the web interface.",
+          "label": "Web port",
+          "name": "WEB_PORT"
+        },
+        {
+          "description": "Generate with openssl rand -hex 32. Use hex only, as this password is also part of the database URL. Keep it for redeployments.",
+          "label": "PostgreSQL password (required)",
+          "name": "POSTGRES_PASSWORD"
+        },
+        {
+          "description": "Run openssl rand -hex 32 again for a separate secret. Keep this value for redeployments.",
+          "label": "Worker secret (required)",
+          "name": "MEDIA_TRACK_WORKER_SECRET"
+        }
+      ],
+      "logo": "https://raw.githubusercontent.com/fancydirty/mediary-scout/main/apps/desktop/build/icon.png",
+      "name": "mediary-scout",
+      "note": "Run <code>openssl rand -hex 32</code> twice and use a different result for each required field. Save both for redeployments.<br>Open <code>http://127.0.0.1:3000</code> on the Docker host or use the address and port you selected. Keep access restricted to trusted devices. Connect a cloud drive in Settings.<br>PostgreSQL and app files persist in the <code>pgdata</code> and <code>mediary-data</code> volumes.",
+      "platform": "linux",
+      "repository": {
+        "stackfile": "sources/stacks/mediary-scout.yml",
+        "url": "https://github.com/lissy93/portainer-templates"
+      },
+      "restart_policy": "unless-stopped",
+      "title": "Mediary Scout",
+      "type": 3
     }
   ],
   "version": "3"

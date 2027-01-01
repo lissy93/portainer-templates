@@ -1,0 +1,45 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: mediatrack
+      POSTGRES_USER: mediatrack
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a random PostgreSQL password}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "mediatrack", "-d", "mediatrack"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  web:
+    image: ghcr.io/fancydirty/mediary-scout:v2027.01.01
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      MEDIA_TRACK_POSTGRES_URL: "postgres://mediatrack:${POSTGRES_PASSWORD:?Set a random PostgreSQL password}@postgres:5432/mediatrack"
+      MEDIA_TRACK_WORKER_SECRET: ${MEDIA_TRACK_WORKER_SECRET:?Set an independent worker secret}
+      MEDIA_TRACK_SEARCH_PROVIDER: tmdb
+      MEDIA_TRACK_WORKFLOW_ADAPTER: connector
+      MEDIA_TRACK_STORAGE_ADAPTER: "115"
+      MEDIA_TRACK_AGENT_ADAPTER: vercel-ai
+      MEDIA_TRACK_DEMO_SEED: "0"
+      MEDIA_TRACK_DATA_DIR: /app/data
+    ports:
+      - "${WEB_BIND_ADDRESS:-127.0.0.1}:${WEB_PORT:-3000}:3000"
+    volumes:
+      - mediary-data:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r => process.exit(r.ok ? 0 : 1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  mediary-data:
