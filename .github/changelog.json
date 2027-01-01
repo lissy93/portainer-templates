@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "v1.6.0",
+      "previous": "v1.5.27",
+      "date": "2027-01-01",
+      "templateCount": 940,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": []
+    },
+    {
       "version": "v1.5.27",
       "previous": "v1.5.26",
       "date": "2026-12-31",
