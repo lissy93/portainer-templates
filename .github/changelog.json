@@ -1,6 +1,117 @@
 {
   "entries": [
     {
+      "version": "v1.6.1",
+      "previous": "v1.6.0",
+      "date": "2027-01-01",
+      "templateCount": 957,
+      "added": [
+        "Apprise",
+        "DokuWiki (stack)",
+        "Dokuwiki (container)",
+        "EMQX",
+        "HedgeDoc (stack)",
+        "Hedgedoc (container)",
+        "InfluxDB 2",
+        "Jellymeme",
+        "Joomla (container)",
+        "Joomla (stack)",
+        "Kumbara",
+        "LibreSpeed (stack)",
+        "Radicale",
+        "Reactive Resume (stack)",
+        "Reactive-Resume (container)",
+        "The Lounge (stack)",
+        "Thelounge (container)",
+        "Twenty",
+        "USCIS Tracker",
+        "Wiki.js (stack)",
+        "Wishlist",
+        "pgAdmin (container)",
+        "pgAdmin (stack)"
+      ],
+      "removed": [
+        "Dokuwiki",
+        "Hedgedoc",
+        "Joomla",
+        "Reactive-Resume",
+        "Thelounge",
+        "pgAdmin"
+      ],
+      "renamed": [
+        {
+          "from": "Librespeed",
+          "to": "Librespeed (container)"
+        },
+        {
+          "from": "Wikijs",
+          "to": "Wikijs (container)"
+        }
+      ],
+      "updated": [
+        {
+          "title": "Code-server (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Filestash",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Ghostfolio",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Leantime",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Odoo (container)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Odoo (stack)",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "RomM",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "Stars Organizer",
+          "fields": [
+            "env"
+          ]
+        },
+        {
+          "title": "Wallabag",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "title": "code-server (stack)",
+          "fields": [
+            "description"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.6.0",
       "previous": "v1.5.27",
       "date": "2027-01-01",
