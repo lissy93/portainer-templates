@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "version": "v1.6.3",
+      "previous": "v1.6.2",
+      "date": "2027-01-02",
+      "templateCount": 958,
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "updated": [
+        {
+          "title": "Openssh-server",
+          "fields": [
+            "env"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v1.6.2",
       "previous": "v1.6.1",
       "date": "2027-01-01",
